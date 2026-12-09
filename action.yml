@@ -1,0 +1,8 @@
+name: GITS E2E Action
+description: Minimal composite action used by GITS E2E-ADAPTER actions-copy tests
+runs:
+  using: composite
+  steps:
+    - name: Emit marker
+      shell: bash
+      run: echo "GITS_E2E_ACTION_OK=true"
